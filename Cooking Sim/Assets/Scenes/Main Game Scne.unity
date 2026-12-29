@@ -938,7 +938,7 @@ MonoBehaviour:
   gameInput: {fileID: 1952259159}
   counterLayerMask:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 1
 --- !u!1001 &1888414058
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -1,7 +1,20 @@
+using System;
 using UnityEngine;
 
 public class Player : MonoBehaviour
+
+
 {
+
+    public static Player Instance {get; private set;}
+
+
+
+    public event EventHandler<OnSelectedCounterChangedEventArgs> OnSelectedCounterChanged;
+    public class OnSelectedCounterChangedEventArgs : EventArgs
+    {
+        public ClearCounter selectedCounter;
+    }
 
 
     [SerializeField] private float moveSpeed = 7f;
@@ -15,6 +28,14 @@ public class Player : MonoBehaviour
     private Vector3 lastInteractDir;
     private ClearCounter selectedCounter;
 
+    private void Awake()
+    {
+        if (Instance != null)
+        {
+            Debug.LogError("this game have more then one player instance");
+        }
+        Instance = this;
+    }
 
 
 
@@ -69,16 +90,15 @@ public class Player : MonoBehaviour
                 //Has ClearCounter  
                 if (clearCounter != selectedCounter)
                 {
-                    selectedCounter = clearCounter;
-                }
+                    SetSelectedCounter(clearCounter);
+                } 
             }
         }
         else
         {
-            selectedCounter = null;
-        }
+            SetSelectedCounter(null);
 
-        Debug.Log(selectedCounter);
+        }
     }
 
     private void handleMovement()
@@ -143,6 +163,17 @@ public class Player : MonoBehaviour
         transform.forward = Vector3.Slerp(transform.forward, moveDir, Time.deltaTime * rotateSpeed);
 
 
+    }
+
+    private void SetSelectedCounter(ClearCounter selectedCounter)
+    {
+        this.selectedCounter = selectedCounter;
+
+        OnSelectedCounterChanged?.Invoke(this, new OnSelectedCounterChangedEventArgs
+        {
+            selectedCounter = selectedCounter
+
+        });
     }
 
 
