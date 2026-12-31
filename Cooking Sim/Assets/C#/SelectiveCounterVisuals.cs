@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-public class SelectiveCounterVisuals: MonoBehaviour 
+public class SelectiveCounterVisuals : MonoBehaviour
 
 {
 
@@ -14,20 +14,20 @@ public class SelectiveCounterVisuals: MonoBehaviour
         Player.Instance.OnSelectedCounterChanged += Player_OnSelectedCounterChanged;
     }
 
-    private void Player_OnSelectedCounterChanged(object sender , Player.OnSelectedCounterChangedEventArgs e)
+    private void Player_OnSelectedCounterChanged(object sender, Player.OnSelectedCounterChangedEventArgs e)
     {
-        if(e.selectedCounter == clearCounter)
+        if (e.selectedCounter == clearCounter)
         {
             Show();
-            Debug.Log("Show");
+
         }
         else
         {
             Hide();
-            Debug.Log("Hide");
+
         }
     }
-    
+
     private void Show()
     {
         visualGameObject.SetActive(true);

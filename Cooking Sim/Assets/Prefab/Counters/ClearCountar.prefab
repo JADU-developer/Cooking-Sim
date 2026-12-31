@@ -69,7 +69,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c911f8cae8dac11418cb4baa1f64741d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClearCounter
-  tomatoPrefab: {fileID: 63661219128000314, guid: acb94ffa5aebb9b49ae65090e32290b6, type: 3}
+  kitchenObjectSO: {fileID: 11400000, guid: 707b88a9a42e995489efe668af3d515f, type: 2}
   counterTopPoint: {fileID: 4376621384253912159}
 --- !u!1 &6488825140355065143
 GameObject:
