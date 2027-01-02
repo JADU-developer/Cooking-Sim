@@ -58,15 +58,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 73426570b8ff73144822fb759b0b60a3, type: 3}
       propertyPath: m_LocalScale.x
-      value: 141
+      value: 137
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 73426570b8ff73144822fb759b0b60a3, type: 3}
       propertyPath: m_LocalScale.y
-      value: 141
+      value: 137
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 73426570b8ff73144822fb759b0b60a3, type: 3}
       propertyPath: m_LocalScale.z
-      value: 141
+      value: 137
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 73426570b8ff73144822fb759b0b60a3, type: 3}
       propertyPath: m_LocalPosition.x
@@ -149,15 +149,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 73426570b8ff73144822fb759b0b60a3, type: 3}
       propertyPath: m_LocalScale.x
-      value: 140
+      value: 135
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 73426570b8ff73144822fb759b0b60a3, type: 3}
       propertyPath: m_LocalScale.y
-      value: 140
+      value: 135
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 73426570b8ff73144822fb759b0b60a3, type: 3}
       propertyPath: m_LocalScale.z
-      value: 140
+      value: 135
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 73426570b8ff73144822fb759b0b60a3, type: 3}
       propertyPath: m_LocalPosition.x
@@ -304,10 +304,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c911f8cae8dac11418cb4baa1f64741d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClearCounter
-  kitchenObjectSO: {fileID: 0}
   counterTopPoint: {fileID: 5930362570574316465}
-  secondClearCounter: {fileID: 0}
-  testing: 0
+  kitchenObjectSO: {fileID: 0}
 --- !u!4 &5930362570574316465 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4376621384253912159, guid: 98ae57b135bceb04ba03930aca6d7186, type: 3}
