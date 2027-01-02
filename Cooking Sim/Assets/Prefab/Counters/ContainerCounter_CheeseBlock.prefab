@@ -48,9 +48,13 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3463207551025401192, guid: e9396a98ac5971b489cae19e0ef836f2, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 4f978b4df30a56b49b25258388f63435, type: 3}
     - target: {fileID: 6955390007644419744, guid: e9396a98ac5971b489cae19e0ef836f2, type: 3}
       propertyPath: m_Name
-      value: ContainerCounter_Cheese
+      value: ContainerCounter_CheeseBlock
       objectReference: {fileID: 0}
     - target: {fileID: 7590599280215310173, guid: e9396a98ac5971b489cae19e0ef836f2, type: 3}
       propertyPath: kitchenObjectSO
